@@ -1,0 +1,23 @@
+/* Shared brand tokens for the customer app (.cx) and admin panel (.ax). */
+.cx, .ax {
+  --porcelain: #fbf4f2;
+  --blush: #f6e6e2;
+  --plum: #34202c;
+  --plum-2: #4b2e3f;
+  --hibiscus: #b23f63;
+  --hibiscus-50: #fbecf0;
+  --gold: #c8973a;
+  --gold-soft: #f3e3c3;
+  --jade: #2e6b5c;
+  --jade-50: #e3efea;
+  --line: #eedfdb;
+  --mute: #8c757f;
+  --card: #fffdfc;
+  --r-lg: 22px;
+  --r-md: 16px;
+  --r-sm: 12px;
+  --lift: 0 1px 1px rgba(52, 32, 44, .04), 0 8px 24px -10px rgba(52, 32, 44, .18);
+  --serif: 'Young Serif', Georgia, serif;
+  font-family: 'Figtree', system-ui, sans-serif;
+  color: var(--plum);
+}
